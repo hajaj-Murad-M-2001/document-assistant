@@ -1,0 +1,1 @@
+Laravel is a PHP framework for web applications.

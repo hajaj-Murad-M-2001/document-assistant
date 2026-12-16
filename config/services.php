@@ -34,5 +34,10 @@ return [
             'channel' => env('SLACK_BOT_USER_DEFAULT_CHANNEL'),
         ],
     ],
+    'ai' => [
+    'key' => env('AI_API_KEY'),
+    'model' => env('AI_MODEL', 'claude-sonnet-4-6'),
+    'url' => 'https://api.anthropic.com/v1/messages',
+],
 
 ];
